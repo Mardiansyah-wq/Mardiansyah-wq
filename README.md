@@ -1,128 +1,41 @@
 <div align="center">
 
-# 👋 Hi, I'm Mardian
+# 👋 Halo, saya Mardian!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=RPL+Student;Cyber+Security+Enthusiast;Web+Developer+in+Progress;Learning+Linux+%26+Web+Security" alt="Typing SVG" />
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=500&lines=Pelajar+RPL+%F0%9F%92%BB;Belajar+Cyber+Security+%F0%9F%94%90;Belajar+Linux+%F0%9F%90%A7;Terus+Belajar+dan+Berkembang+%F0%9F%94%A5" alt="Animasi teks">
 
 </div>
 
----
+## 👨‍💻 Tentang Saya
 
-## 🧑‍💻 About Me
+Saya adalah pelajar **Rekayasa Perangkat Lunak (RPL)** yang sedang belajar tentang pemrograman dan teknologi.
 
-```text
-Name        : Mardian
-Role        : RPL Student
-Interest    : Cyber Security & Software Development
-Currently   : Learning Web Development & Cyber Security
-Goal        : Become a skilled Cyber Security Professional
-```
+Saat ini saya tertarik dengan:
 
----
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,cpp,mysql,git,github,vscode,linux" />
-
-</div>
-
----
-
-## 🔐 Cyber Security Journey
-
-```text
-Networking
-    ↓
-Linux Fundamentals
-    ↓
-Cyber Security Fundamentals
-    ↓
-Web Security
-    ↓
-Web Penetration Testing
-    ↓
-CTF & Security Labs
-```
-
-I'm currently exploring:
-
+* 💻 Pemrograman
+* 🌐 Web Development
 * 🐧 Linux
-* 🌐 Networking
-* 🔐 Web Security
+* 🔐 Cyber Security
 * 🕵️ Web Penetration Testing
-* 🛡️ Blue Team & SOC Fundamentals
-* 🧠 Threat Intelligence
-* 🧪 CTF & Security Labs
 
----
+## 🛠️ Yang Sedang Dipelajari
 
-## 🚀 Projects
+* HTML & CSS
+* JavaScript
+* PHP & Laravel
+* MySQL
+* Git & GitHub
+* Linux
+* Dasar-dasar Cyber Security
 
-| Project            | Description                         | Tech              |
-| ------------------ | ----------------------------------- | ----------------- |
-| 🍱 E-Canteen       | School canteen management system    | PHP, MySQL        |
-| 📚 Student Journal | Student attendance & journal system | Laravel, MySQL    |
-| 🔐 Cyber Labs      | Security experiments & CTF          | Linux, Networking |
-| 🌐 Laravel CRUD    | Backend learning projects           | Laravel           |
+## 🚀 Tujuan
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mardiansyah&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mardiansyah&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Mardiansyah&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Mardiansyah/Mardiansyah/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```text
-[████████████████░░░░] Web Development
-[██████████████░░░░░░] Linux
-[████████████░░░░░░░░] Networking
-[██████████░░░░░░░░░░] Cyber Security
-[████████░░░░░░░░░░░░] Web Pentesting
-```
-
-> Learning slowly, building consistently, and trying not to break production. 💀
+Terus meningkatkan kemampuan dalam **software development** dan **cyber security**, serta membangun berbagai project untuk menambah pengalaman.
 
 ---
 
 <div align="center">
 
-### 🚀 Keep Learning • Keep Building • Stay Curious
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+**Belajar → Mencoba → Gagal → Memperbaiki → Belajar lagi 🔥**
 
 </div>
